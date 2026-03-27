@@ -1,0 +1,18 @@
+{%extends 'base.html'%}
+{%block content%}
+<center>
+    <form action='/read_accno'>
+        <table class='table-primary m-5 p-4 text-white-50 bg-dark' border= "2">
+
+            <tr>
+                <td>AccountNo</td>
+                <td><input type=number name='accno'></td>
+            </tr>
+            <tr>
+                <td><input type= "submit" name='Update'></td>
+                <td><input type= "reset" name='Clear'></td>
+            </tr>
+        </table>
+    </form>
+</center>
+{%endblock content%}

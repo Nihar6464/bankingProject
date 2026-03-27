@@ -1,0 +1,5 @@
+.bg-image {
+    background-image: url("/static/img/banking.jpg");
+    height: 100vh;
+    background-size: cover;
+}
